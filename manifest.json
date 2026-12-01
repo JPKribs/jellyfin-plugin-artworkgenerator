@@ -9,6 +9,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "12.4.9.0",
+        "changelog": "\n## Added\n- Move to Bract in Settings exports the settings, designs, logo designs, and profiles as one file that Bract imports\n- The docs say how to move to Bract, the Siphonophore plugin that carries Artwork Generator forward",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-artworkgenerator/releases/download/v12.4.9.0/jellyfin-plugin-artworkgenerator-12.4.9.0.zip",
+        "checksum": "9acb0626b777d7a07b9b665d3c7d486a",
+        "timestamp": "2026-12-01T06:53:33Z"
+      },
+      {
         "version": "12.4.8.1",
         "changelog": "\n## Changed\n- The server log stays quieter, with per item steps such as frame extraction retries and backdrop fallbacks written at Debug\n\n## Developer\n- skills/logging.md sets how activity entries and server log lines are written",
         "targetAbi": "12.4.0.0",
