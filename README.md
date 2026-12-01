@@ -4,6 +4,10 @@ A Jellyfin plugin that generates artwork for TV shows, films, standalone videos,
 
 <br clear="left">
 
+## Bract
+
+Artwork Generator continues as **[Bract](https://github.com/siphonophore-org/bract)**, part of [Siphonophore](https://github.com/siphonophore-org/siphonophore). **Settings > Move to Bract** exports everything here as one file that Bract imports. See [Move to Bract](https://jpkribs.github.io/jellyfin-plugin-artworkgenerator/SETTINGS/#move-to-bract).
+
 ## Documentation
 
 Installation, poster styles, design examples, and every setting are covered in the **[Artwork Generator documentation](https://jpkribs.github.io/jellyfin-plugin-artworkgenerator/)**.

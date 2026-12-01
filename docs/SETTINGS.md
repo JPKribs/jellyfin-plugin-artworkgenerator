@@ -66,6 +66,18 @@ The **Font** lists on **Designs** and **Logos** group the families under **Uploa
 !!! info "Font licenses"
     The bundled fonts come from the [Google Fonts repository](https://github.com/google/fonts) and are licensed under the [SIL Open Font License 1.1](https://openfontlicense.org). Each family's license ships with its files in the plugin.
 
+### Move to Bract
+
+Artwork Generator continues as [Bract](https://bract.siphonophore.org), part of [Siphonophore](https://github.com/siphonophore-org/siphonophore). **Move to Bract** sits below **Fonts**, and takes everything here to it in one file.
+
+1. Select **Export for Bract**. The browser saves `artwork-generator-for-bract.json`, which holds the settings, frame extraction, every design, every logo design, and every profile with its assigned items.
+2. Install Bract from the Siphonophore repository, and restart Jellyfin.
+3. In Bract, open **Settings > Import**, select **Choose a file**, and pick the export. Bract replaces its own settings, designs, logo designs, and profiles with the ones in the file.
+4. Upload any uploaded fonts again under **Fonts** in Bract. Fonts are files of their own and are not in the export.
+5. In each library's settings, tick **Bract** under **Image Fetchers** where **Artwork Generator** is ticked.
+
+The export changes nothing here, so both plugins can stay installed while Bract is set up.
+
 ## Profiles
 
 The Profiles tab, showing a profile with two series assigned and the **Primary** images grid.

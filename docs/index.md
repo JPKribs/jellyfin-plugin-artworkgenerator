@@ -4,6 +4,9 @@
 
 Artwork Generator is a Jellyfin plugin that generates artwork for TV shows, films, standalone videos, collections, and folders using smart frame analysis, black frame detection, letterbox detection, and configurable styling. It makes episode posters, portrait series, season, and movie posters, thumbs, backdrops, and text logos, filling in missing or generic artwork with clean, consistent visuals.
 
+!!! note "Bract"
+    Artwork Generator continues as [Bract](https://bract.siphonophore.org), part of Siphonophore. See [Move to Bract](SETTINGS.md#move-to-bract) to take the settings, designs, logo designs, and profiles here to it.
+
 ## How It Works
 
 Artwork Generator scans video files, evaluates multiple frames, and selects strong candidates while avoiding fades, black screens, and letterboxed shots. The selected frame is turned into an image and optionally styled with configurable text such as a title or numbering. Seasons and series use frames from their own episodes, a film uses its own video, and a collection or folder uses the videos it holds.

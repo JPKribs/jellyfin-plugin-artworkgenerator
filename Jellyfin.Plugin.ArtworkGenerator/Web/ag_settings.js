@@ -1,5 +1,5 @@
 // ag_settings.js
-// The Settings tab, which holds the plugin wide options, frame extraction, and the uploaded fonts.
+// The Settings tab, which holds the plugin wide options, frame extraction, the uploaded fonts, and the export for Bract.
 
 import {
     confirmDialog,
@@ -9,7 +9,10 @@ import {
     createFilePicker,
     createRecordList,
     disableHiddenFields,
+    downloadJson,
     initCollapsibles,
+    PLUGIN_ID,
+    sameId,
     t,
     withLanguage
 } from './configurationpage?name=ag_shared.js';
@@ -368,9 +371,35 @@ function build(view) {
         });
     }
 
+    // exportForBract
+    // Downloads the settings, designs, logo designs, and profiles as one file in the format Bract's Settings imports. Uploaded fonts are files of their own and stay out of it.
+    function exportForBract() {
+        Promise.all([
+            shared.getConfig(),
+            ApiClient.ajax({ type: 'GET', url: ApiClient.getUrl('Plugins/ArtworkGenerator/Logos'), dataType: 'json' }),
+            ApiClient.getInstalledPlugins().catch(function () { return []; })
+        ]).then(function (results) {
+            var installed = (results[2] || []).find(function (plugin) { return sameId(plugin.Id, PLUGIN_ID); });
+            downloadJson('artwork-generator-for-bract.json', {
+                format: 'BractExport',
+                formatVersion: 1,
+                source: 'Artwork Generator',
+                sourceVersion: installed ? installed.Version : '',
+                createdDate: new Date().toISOString(),
+                configuration: results[0],
+                logos: results[1]
+            });
+            shared.setStatus('bractStatus', t.tr('ToastExportedForBract'));
+        }).catch(function (error) {
+            console.error('Export error:', error);
+            shared.setStatus('bractStatus', t.tr('ErrorExportForBract'), true);
+        });
+    }
+
     function bindPage() {
         initCollapsibles(view);
         bindFonts();
+        view.querySelector('#btnExportForBract').addEventListener('click', exportForBract);
         saveBar = createArtworkSaveBar(view.querySelector('#AgSettingsForm'), view.querySelector('#saveBarHost'), tracker, {
             save: savePluginSettings,
             savedText: t.tr('SettingsSaved'),
