@@ -4,17 +4,23 @@ A Jellyfin plugin that generates artwork for TV shows, films, standalone videos,
 
 <br clear="left">
 
-## Bract
+> [!WARNING]
+> **Artwork Generator is deprecated in favor of [Bract](https://github.com/siphonophore-org/bract).** New features and fixes go into Bract. Install Bract and move your settings across with the steps below.
 
-Artwork Generator continues as **[Bract](https://github.com/siphonophore-org/bract)**, part of [Siphonophore](https://github.com/siphonophore-org/siphonophore). New features and fixes go into Bract.
+## Moving to Bract
 
-Bract installs from the Siphonophore plugin repository:
+Bract is part of [Siphonophore](https://github.com/siphonophore-org/siphonophore) and installs from the Siphonophore plugin repository:
 
 ```
 https://repo.siphonophore.org/stable
 ```
 
-**Settings > Move to Bract** here exports the settings, designs, logo designs, and profiles as one file, and **Settings > Import** in Bract takes it. See [Move to Bract](https://jpkribs.github.io/jellyfin-plugin-artworkgenerator/SETTINGS/#move-to-bract) for the steps and the [Bract documentation](https://bract.siphonophore.org) for the rest.
+1. In Artwork Generator, select **Settings > Move to Bract > Export for Bract**. It saves the settings, designs, logo designs, and profiles as one file.
+2. Add the repository above under **Dashboard > Plugins > Repositories**, install **Bract** from the **Catalog**, and restart Jellyfin.
+3. In Bract, open **Settings > Import** and pick the file.
+4. Upload any uploaded fonts again in Bract, and tick **Bract** under **Image Fetchers** in each library that ticks **Artwork Generator**.
+
+See [Move to Bract](https://jpkribs.github.io/jellyfin-plugin-artworkgenerator/SETTINGS/#move-to-bract) for the full steps and the [Bract documentation](https://bract.siphonophore.org) for the rest. Both plugins can stay installed while Bract is set up.
 
 ## Documentation
 

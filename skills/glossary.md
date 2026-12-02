@@ -98,5 +98,5 @@ The agreed name for every concept in this plugin. The UI, the docs, messages, an
 | Edit Images | Jellyfin's dialog for picking an item's images, where the plugin offers choices | Image editor, image picker |
 | Choices | The images the plugin offers in **Edit Images** for one image | Candidates, alternates |
 | Image Fetchers | The library setting where **Artwork Generator** is turned on | Image providers, metadata providers |
-| Bract | The Siphonophore plugin that carries Artwork Generator forward. **Move to Bract** in **Settings** exports to it | The new plugin, v2 |
+| Bract | The Siphonophore plugin that replaces Artwork Generator, which is deprecated in its favor. **Move to Bract** in **Settings** exports to it | The new plugin, v2 |
 | Refresh | Jellyfin's metadata refresh, which makes any missing image a profile turns on | Scan, rebuild |
