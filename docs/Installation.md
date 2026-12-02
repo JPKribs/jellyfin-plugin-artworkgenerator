@@ -1,7 +1,7 @@
 # Installation
 
-!!! warning "Deprecated"
-    Artwork Generator is deprecated in favor of [Bract](https://bract.siphonophore.org), which installs from `https://repo.siphonophore.org/stable`. Install Bract on a new server. A server that already runs Artwork Generator moves across with [Move to Bract](SETTINGS.md#move-to-bract).
+!!! warning "Deprecation"
+    Artwork Generator is retired in favor of [Bract](https://bract.siphonophore.org), which installs from `https://repo.siphonophore.org/stable`. Install Bract on a new server. A server that already runs Artwork Generator moves across with [Move to Bract](SETTINGS.md#move-to-bract).
 
 ## Add the Plugin Repository
 

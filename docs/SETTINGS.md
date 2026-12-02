@@ -68,7 +68,7 @@ The **Font** lists on **Designs** and **Logos** group the families under **Uploa
 
 ### Move to Bract
 
-Artwork Generator is deprecated in favor of [Bract](https://bract.siphonophore.org), part of [Siphonophore](https://github.com/siphonophore-org/siphonophore). **Move to Bract** sits below **Fonts**, and takes everything here to it in one file.
+Artwork Generator is retired in favor of [Bract](https://bract.siphonophore.org), part of [Siphonophore](https://github.com/siphonophore-org/siphonophore). **Move to Bract** sits below **Fonts**, and takes everything here to it in one file.
 
 1. Select **Export for Bract**. The browser saves `artwork-generator-for-bract.json`, which holds the settings, frame extraction, every design, every logo design, and every profile with its assigned items.
 2. Add `https://repo.siphonophore.org/stable` under **Dashboard > Plugins > Repositories**, install **Bract** from the **Catalog**, and restart Jellyfin. See [Bract's installation page](https://bract.siphonophore.org/Installation/).
