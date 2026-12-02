@@ -2,7 +2,7 @@
   {
     "guid": "b8715e44-6b77-4c88-9c74-2b6f4c7b9a1e",
     "name": "Artwork Generator",
-    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control.",
+    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control. It continues as Bract, which installs from https://repo.siphonophore.org/stable.",
     "overview": "Generate artwork from your own video.",
     "imageUrl": "https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/refs/heads/master/Jellyfin.Plugin.ArtworkGenerator/Assets/Logo.png",
     "owner": "JPKribs",
