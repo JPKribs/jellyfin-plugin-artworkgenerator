@@ -1,5 +1,8 @@
 # Installation
 
+!!! note "Bract"
+    Artwork Generator continues as [Bract](https://bract.siphonophore.org), which installs from `https://repo.siphonophore.org/stable`. A server that already runs Artwork Generator moves across with [Move to Bract](SETTINGS.md#move-to-bract).
+
 ## Add the Plugin Repository
 
 1. Open Jellyfin and go to **Dashboard > Plugins > Repositories**.
