@@ -6,7 +6,7 @@
 name: Artwork Generator
 guid: b8715e44-6b77-4c88-9c74-2b6f4c7b9a1e
 imageUrl: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/refs/heads/master/Jellyfin.Plugin.ArtworkGenerator/Assets/Logo.png
-version: "12.4.9.0"
+version: "12.4.9.1"
 targetAbi: 12.4.0.0
 framework: net10.0
 overview: "Generate artwork from your own video."
@@ -17,6 +17,6 @@ owner: JPKribs
 artifacts:
 - Jellyfin.Plugin.ArtworkGenerator.dll
 changelog:
-  added:
-  - Move to Bract in Settings exports the settings, designs, logo designs, and profiles as one file that Bract imports
-  - The docs say how to move to Bract, the Siphonophore plugin that carries Artwork Generator forward
+  changed:
+  - Move to Bract in Settings names the repository Bract installs from
+  - The catalog description says Artwork Generator continues as Bract
